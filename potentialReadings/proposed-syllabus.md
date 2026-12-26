@@ -4,20 +4,20 @@
 
 **Audience.** Applied Bayesian statisticians who have trained a neural network but never worked with an LLM. Reading only.
 
-`index.html` now follows this syllabus. The evidence behind each choice is in [candidates.md](candidates.md) and the [reviews](reviews/). The reviews are simulated by a model, so treat them as reading notes, not as independent opinions. The readings for weeks 1 to 4 and week 7 come from the current page and were not reviewed.
+**Update: the page now assigns one main reading per week to cut the load.** The table below shows it. In the weekly notes further down, the other main reading is now optional. The evidence behind each choice is in [candidates.md](candidates.md) and the [reviews](reviews/). The reviews are simulated by a model, so treat them as reading notes, not as independent opinions. The readings for weeks 1 to 4 and week 7 come from the current page and were not reviewed.
 
-| Week | Topic | Main readings | Change from the original page |
+| Week | Topic | Main reading | Change from the original page |
 |---|---|---|---|
-| 1 | Transformer architecture | Turner; Ferrando et al. | None |
-| 2 | Pretraining | Brown et al.; Baptista, Stuart and Tran | None |
-| 3 | Post-training | Ouyang et al.; DeepSeek-AI | None |
-| 4 | Scaling laws | Hoffmann et al.; Besiroglu et al. | None |
-| 5 | Pretraining data selection | Albalak et al.; Longpre et al. | **New** |
-| 6 | Post-training data selection | Ivison et al.; Liu, Shi and Sun | **New** |
-| 7 | In-context learning | Xie et al.; Olsson et al. | Was week 6 |
-| 8 | Circuits and superposition | Elhage et al. (2021 and 2022) | Was week 9, with tighter sections |
-| 9 | Sparse autoencoders | Karvonen; Bricken et al. | **New** |
-| 10 | Are the features real? | Paulo and Belrose; Korznikov et al. | Korznikov et al. replaces Nelson et al. |
+| 1 | Transformer architecture | Turner | None |
+| 2 | Pretraining | Baptista, Stuart and Tran | None |
+| 3 | Post-training | Ouyang et al. | None |
+| 4 | Scaling laws | Hoffmann et al. | None |
+| 5 | Pretraining data selection | Albalak et al. | **New** |
+| 6 | Post-training data selection | Ivison et al. | **New** |
+| 7 | In-context learning | Xie et al. | Was week 6 |
+| 8 | Superposition | Elhage et al. (2022) | Was week 9, with tighter sections |
+| 9 | Sparse autoencoders | Bricken et al. | **New** |
+| 10 | Are the features real? | Paulo and Belrose | Retitled; Nelson et al. is optional |
 
 Removed from the main schedule: the logit matrix, low-rank adaptation, and measuring capabilities.
 
